@@ -1,0 +1,7 @@
+dept_id,dept_name,market_median_usd,replacement_cost_mult
+1,Engineering,115000.0,1.5
+2,Data & Analytics,105000.0,1.45
+3,Sales & GTM,90000.0,1.25
+4,Customer Success,72000.0,0.9
+5,Product & Design,108000.0,1.4
+6,Operations & G&A,75000.0,0.85
